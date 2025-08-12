@@ -1,0 +1,309 @@
+@font-face {
+  font-family: "DIN Next";
+  src: url("../styles/fonts/DINNextW1G-Regular.otf");
+}
+*{
+  overflow-x: hidden;
+}
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+
+}
+
+.navbar-container {
+  padding-top: 20px;
+  padding-left: 50px;
+  padding-right: 50px;
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+}
+.navbar-icon-container {
+  display: flex;
+  gap: 20px;
+}
+.navbar-links {
+  width: 100%;
+  display: flex;
+  margin-left: -93px;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.navbar-links ul {
+  display: flex;
+  gap: 20px;
+  text-transform: uppercase;
+  text-decoration: none;
+  list-style: none;
+  font-family: "DIN Next", sans-serif;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 700;
+  height: 24px;
+  letter-spacing: normal;
+  line-height: 24px;
+  list-style-image: none;
+  list-style-position: outside;
+  list-style-type: none;
+  margin-bottom: 9px;
+  margin-left: 0px;
+  margin-right: 0px;
+  margin-top: 9px;
+  overflow-wrap: break-word;
+  position: relative;
+  text-align: center;
+}
+.offer-code-container {
+  background-color: rgb(2, 63, 133);
+  color: white;
+  width: 100%;
+  height: 30px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  text-align: center;
+  font-family: "DIN Next", sans-serif;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 500;
+  height: auto;
+  letter-spacing: 0.45px;
+}
+.main-container {
+  width: 100%;
+}
+
+.best-seller-text {
+  margin-top: 20px;
+  text-transform: uppercase;
+  text-align: center;
+  font-family: "DIN Next", sans-serif;
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 800;
+  height: 42px;
+  letter-spacing: normal;
+  line-height: 42px;
+}
+
+.product-card-container {
+    margin-top: 50px;
+  display: flex;
+  justify-content: center;
+}
+.card1 {
+  padding-left: 20px;
+  width: 198px;
+  height: 313px;
+  position: relative;
+  overflow: hidden;
+}
+.best-seller-icon {
+  border: 1px solid rgb(2, 63, 133);
+  color: rgb(2, 63, 133);
+  padding: 10px;
+  border-radius: 8px;
+  position: absolute;
+  top: 0;
+  font-family: "DIN Next", sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 0px;
+  text-transform: uppercase;
+}
+.product-information {
+  margin-top: 5px;
+  text-align: center;
+}
+.heading {
+  margin-bottom: 10px;
+  font-family: "DIN Next", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  height: 26px;
+  letter-spacing: normal;
+  line-height: 26px;
+}
+.sub1 {
+  margin-bottom: 10px;
+  font-family: "DIN Next", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  height: auto;
+  letter-spacing: normal;
+  line-height: 18px;
+}
+.sub2 {
+  margin-bottom: 10px;
+  font-family: "DIN Next", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  height: auto;
+  letter-spacing: normal;
+  line-height: 18px;
+}
+.price {
+  color: rgb(2, 63, 133);
+}
+.photo-container{
+    margin: 0 auto;
+    margin-top: 30px;
+    display: flex;
+    width: 1240px;
+    height: 881px;
+   
+}
+.second-photo-container{
+    margin-left: 30px;
+    width: auto;
+    width: 1000px;
+    display: flex;
+    gap: 20px;
+}
+.must-have-cards{
+  width: 100%;
+  height: 700px;
+  background: #fffefe;
+  display: flex;
+  align-items: center;
+  padding-left: 90px;
+
+}
+.card1-must-have-cards{
+  width: 20%;
+  height: 600px;
+  background-color: rgb(255, 255, 255);
+  margin-left: 30px;
+
+}
+.last-cantainer{
+  width: 100%;
+height: 500px;
+background: #ffffff;
+font-size: xx-large;
+padding-top: 100px;
+
+}
+.iner-box-last-cantainer{
+  width: 1300px;
+  height: 300px;
+  background: #ffffff;
+  margin-left: 190px;
+  display: flex;
+  justify-content: space-between;
+  
+
+}
+.cards-inner1{
+  width: 250px;
+  height: 300px;
+  border: 1px solid black;
+  background: url(https://z2photorankmedia-a.akamaihd.net/media/6/w/u/6wu85c5/normal.jpg);
+ background-size: cover;
+}
+.cards-inner2{
+  width: 250px;
+  height: 300px;
+  border: 1px solid black;
+  background: url(https://z1photorankmedia-a.akamaihd.net/media/x/k/q/xkqo6c5/normal.jpg);
+ background-size: cover;
+}
+.cards-inner3{
+  width: 250px;
+  height: 300px;
+  border: 1px solid black;
+  background: url(https://z3photorankmedia-a.akamaihd.net/media/e/i/q/eiq5ac5/normal.jpg);
+ background-size: cover;
+}
+.cards-inner4{
+  width: 250px;
+  height: 300px;
+  border: 1px solid black;
+  background: url(https://z1photorankmedia-a.akamaihd.net/media/y/5/o/y5oczb5/normal.jpg);
+ background-size: cover;
+}
+
+.cards-inner5{
+  width: 250px;
+  height: 300px;
+  border: 1px solid black;
+  background: url(https://z2photorankmedia-a.akamaihd.net/media/6/w/u/6wu85c5/normal.jpg);
+ background-size: cover;
+}
+.cards-inner3{
+  width: 250px;
+  height: 300px;
+  border: 1px solid black;
+  background: url(https://z2photorankmedia-a.akamaihd.net/media/s/6/o/s6oczb5/normal.jpg);
+ background-size: cover;
+}
+
+
+
+.btnnn{
+width: 150px;
+ height: 40px;
+ background: #ffffff;
+}
+.btnnn:hover{
+  background-color: #000;
+  color: #fffefe;
+}
+.social-media{
+  width: 100%;
+  height: 300px;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+}
+
+.icn{
+  background-color: #ffffff;
+  color: #000000;
+  height: 50px;
+  width: 50px;
+  border-radius: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 0.2px solid black;
+
+}
+.icn:hover{
+background-color: #000;
+color: #ffffff;
+}
+.footer{
+  width: 100%;
+  height: 500px;
+  background-color: #ffffff;
+  display: flex;
+
+}
+.footer-lst{
+  width: 250px;
+  height: 400px;
+  margin-top: 50px;
+  background-color: #ffffff;
+  margin-left: 5px;
+  padding-left: 2;
+  display: flex;
+ flex-direction: column;
+ padding-left: 30px;
+ 
+
+}
+hr{
+  width: 1500px;
+  color: #706363;
+}

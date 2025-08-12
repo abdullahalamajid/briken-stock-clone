@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- saved from url=(0444)https://www.birkenstock.in/web-pixels@73b305c4w82c1918fpb7086179m603a4010/custom/web-pixel-14155862@1/sandbox/modern/?utm_source=adlift_google&utm_medium=adl_cpc&utm_campaign=20277340756&utm_content=722532333487&utm_term=birkenstock&device=c&adgroup=153946685247&gad_source=1&gad_campaignid=20277340756&gbraid=0AAAAACqoX9QbTxf7MV51tXaQLRWuIg1ps&gclid=CjwKCAjwhuHEBhBHEiwAZrvdcjF-%2DxXs6MUDBySLvq_VIjbyh5TxQ9oCe9i3N9eSu6B602bCMJb6pxoCymEQAvD_BwE -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title>Discover the Birkenstock footwear collection at Birkenstock India. – BIRKENSTOCK</title>
+    <script src="./s73b305c4w82c1918fpb7086179m603a4010m.js"></script>
+
+    <script type="text/javascript">
+  (function(shopify) {shopify.extend('WebPixel::Render', function(api) {
+var analytics=api.analytics,browser=api.browser,init=api.init;
+// Step 1. Initialize the JavaScript pixel SDK (make sure to exclude HTML)
+
+
+// Step 2. Subscribe to customer events with analytics.subscribe(), and add tracking
+//  analytics.subscribe("event_name", event => {
+//    pixel("track", "event_name", event.data);
+//  });
+
+const pixelEndpoint = `https://checkout-shopify-webhooks.getsimpl.com/api/v1/webhooks/pixel`;
+
+analytics.subscribe("all_events", (event) => {
+  if (
+    [
+      "checkout_started",
+      "checkout_address_info_submitted",
+      "checkout_completed",
+      "checkout_contact_info_submitted",
+      "checkout_shipping_info_submitted",
+      "checkout_started",
+      "payment_info_submitted",
+    ].includes(event.name)
+  ) {
+    fetch(pixelEndpoint, {
+      method: "POST",
+      headers: {
+        "X-Shopify-Shop-Domain": "birkenstock-india.myshopify.com",
+      },
+      body: JSON.stringify(event),
+    });
+  }
+});
+
+});})(self.webPixelsManager.createShopifyExtend('14155862', 'custom'));
+
+</script>
+
+  </head>
+  <body>
+
+</body></html>

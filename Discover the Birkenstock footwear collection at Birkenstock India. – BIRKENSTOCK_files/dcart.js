@@ -1,0 +1,2 @@
+(function(){var drawer;CartDrawer&&(drawer=new CartDrawer);var refreshCart=function(){drawer&&drawer.refresh&&drawer.refresh()};window.addEventListener("DCART:appApi.initialized",function(){dcartAPI.eventBus.subscribe(dcartAPI.Events.Discount.Applied,function(){refreshCart()}),dcartAPI.eventBus.subscribe(dcartAPI.Events.Discount.Removed,refreshCart)}),window.addEventListener("DCART:appApi.initialized",function(){dcartAPI.discount.setCustomConfig({disableCartRefresh:!0})})})(window);
+//# sourceMappingURL=/cdn/shop/t/520/assets/dcart.js.map?v=178812049255504181291749473675
